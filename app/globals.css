@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #25D366;
+  --secondary-color: #075E54;
+  --tertiary-color: #128C7E;
+  --background-color: #ECE5DD;
+  --message-received: #FFFFFF;
+  --message-sent: #DCF8C6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer utilities {
+  .custom-bg {
+    background-color: var(--background-color);
+  }
+
+  .custom-primary {
+    background-color: var(--primary-color);
+  }
+
+  .custom-message-sent {
+    background-color: var(--message-sent);
+  }
+
+  .custom-message-received {
+    background-color: var(--message-received);
+  }
+}
